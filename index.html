@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Diary | Your Little Happy Place</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🌷 Mood Diary</div>
+        <div class="nav-links">
+            <a href="#today">Today</a>
+            <a href="#journal">My Journal</a>
+            <a href="#history">Mood History</a>
+        </div>
+    </nav>
+
+    <header class="welcome">
+        <div>
+            <p class="eyebrow">YOUR LITTLE CORNER OF PEACE</p>
+            <h1>Hello, sunshine! ☀️</h1>
+            <p>Every feeling deserves a little space.</p>
+        </div>
+        <div class="welcome-flower">🌸</div>
+    </header>
+
+    <main>
+
+        <section class="today-section" id="today">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A MOMENT FOR YOURSELF</p>
+                    <h2>How are you feeling today?</h2>
+                </div>
+                <p id="todayDate" class="date"></p>
+            </div>
+
+            <div class="mood-grid">
+
+                <button class="mood-card" data-mood="Happy" data-emoji="😊">
+                    <span>😊</span>
+                    <p>Happy</p>
+                </button>
+
+                <button class="mood-card" data-mood="Sad" data-emoji="😢">
+                    <span>😢</span>
+                    <p>Sad</p>
+                </button>
+
+                <button class="mood-card" data-mood="Excited" data-emoji="🤩">
+                    <span>🤩</span>
+                    <p>Excited</p>
+                </button>
+
+                <button class="mood-card" data-mood="Calm" data-emoji="😌">
+                    <span>😌</span>
+                    <p>Calm</p>
+                </button>
+
+                <button class="mood-card" data-mood="Anxious" data-emoji="😰">
+                    <span>😰</span>
+                    <p>Anxious</p>
+                </button>
+
+                <button class="mood-card" data-mood="Loved" data-emoji="🥰">
+                    <span>🥰</span>
+                    <p>Loved</p>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="journal-section" id="journal">
+
+            <p class="eyebrow">LET YOUR THOUGHTS FLOW</p>
+            <h2>Today's Little Journal 💌</h2>
+            <p class="journal-subtitle">
+                What's happening in your world today?
+            </p>
+
+            <div class="journal-card">
+
+                <div class="selected-mood">
+                    Selected mood:
+                    <strong id="selectedMood">Not selected yet</strong>
+                </div>
+
+                <textarea id="journalInput"
+                    placeholder="Dear diary, today I feel..."></textarea>
+
+                <button id="saveEntry" class="save-btn">
+                    Save today's entry ♡
+                </button>
+
+                <p id="saveMessage"></p>
+
+            </div>
+        </section>
+
+        <section class="history-section" id="history">
+
+            <p class="eyebrow">LOOK HOW FAR YOU'VE COME</p>
+            <h2>Your Recent Entries 🌼</h2>
+
+            <div id="entriesList" class="entries-list"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ♡ for all your feelings.</p>
+        <p>Remember, every emotion is valid.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
